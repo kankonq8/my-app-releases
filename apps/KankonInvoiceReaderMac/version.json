@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonInvoiceReader-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "B0AD72081D8A5A7B2AEFEB50A4E88FEEE67536EBFE7ACDFBF3865B271845A1EE",
-  "macX64": "KankonInvoiceReader-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "D3E1ADF7811CCD440E1B5A7D15034B8685212CB05609EBFCA5AEF8FC4384E89B",
-  "arm64": { "url": "apps/KankonInvoiceReaderMac/KankonInvoiceReader-Mac-1.0.0-osx-arm64.zip", "sha256": "B0AD72081D8A5A7B2AEFEB50A4E88FEEE67536EBFE7ACDFBF3865B271845A1EE" },
-  "x64": { "url": "apps/KankonInvoiceReaderMac/KankonInvoiceReader-Mac-1.0.0-osx-x64.zip", "sha256": "D3E1ADF7811CCD440E1B5A7D15034B8685212CB05609EBFCA5AEF8FC4384E89B" }
+  "version": "1.0.1",
+  "macArm64": "KankonInvoiceReader-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "5A3A82252748E0A14003AE2A6DCAA8D72A924808F6A13AAA43484A1714F8DCBA",
+  "macX64": "KankonInvoiceReader-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "806799906ABC39E30A4CFA63AA4936C95C5AB1459F212D0962E2F972F5FD2050",
+  "arm64": { "url": "apps/KankonInvoiceReaderMac/KankonInvoiceReader-Mac-1.0.1-osx-arm64.zip", "sha256": "5A3A82252748E0A14003AE2A6DCAA8D72A924808F6A13AAA43484A1714F8DCBA" },
+  "x64": { "url": "apps/KankonInvoiceReaderMac/KankonInvoiceReader-Mac-1.0.1-osx-x64.zip", "sha256": "806799906ABC39E30A4CFA63AA4936C95C5AB1459F212D0962E2F972F5FD2050" }
 }
