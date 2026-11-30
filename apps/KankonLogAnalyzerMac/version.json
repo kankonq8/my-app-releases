@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonLogAnalyzer-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "715BEC9308A1DF1316103455488019D4EBD148816CDA5A7D0FB81340DD3197B5",
+  "macX64": "KankonLogAnalyzer-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "5CCB0D4CFDFBA5BB4A5D96CE676FABCF5BAEE9AD05CA957BE3174E85997328DB",
+  "arm64": { "url": "apps/KankonLogAnalyzerMac/KankonLogAnalyzer-Mac-1.0.0-osx-arm64.zip", "sha256": "715BEC9308A1DF1316103455488019D4EBD148816CDA5A7D0FB81340DD3197B5" },
+  "x64": { "url": "apps/KankonLogAnalyzerMac/KankonLogAnalyzer-Mac-1.0.0-osx-x64.zip", "sha256": "5CCB0D4CFDFBA5BB4A5D96CE676FABCF5BAEE9AD05CA957BE3174E85997328DB" }
+}
