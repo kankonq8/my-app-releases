@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonPresentationMaker-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "9831DC917AF7554345EDB1F5B0C1622B3B0933CCD871BEECDC7AB4A8D93D1397",
-  "macX64": "KankonPresentationMaker-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "32A0ACBDF6D3EE9AAD7510DBD67BE8CEDF76C3E67509036F73637FFB096DF7E4",
-  "arm64": { "url": "apps/KankonPresentationMakerMac/KankonPresentationMaker-Mac-1.0.0-osx-arm64.zip", "sha256": "9831DC917AF7554345EDB1F5B0C1622B3B0933CCD871BEECDC7AB4A8D93D1397" },
-  "x64": { "url": "apps/KankonPresentationMakerMac/KankonPresentationMaker-Mac-1.0.0-osx-x64.zip", "sha256": "32A0ACBDF6D3EE9AAD7510DBD67BE8CEDF76C3E67509036F73637FFB096DF7E4" }
+  "version": "1.0.1",
+  "macArm64": "KankonPresentationMaker-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "B7751C74EBF1368CE5299AABB6D0B537B2EF1A121D1197389D82D83B922CB0B4",
+  "macX64": "KankonPresentationMaker-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "7629A9BDE7398A4822B8A7D7BB65AFA440EC3D40C13B919D5B1D2CFBF33D253C",
+  "arm64": { "url": "apps/KankonPresentationMakerMac/KankonPresentationMaker-Mac-1.0.1-osx-arm64.zip", "sha256": "B7751C74EBF1368CE5299AABB6D0B537B2EF1A121D1197389D82D83B922CB0B4" },
+  "x64": { "url": "apps/KankonPresentationMakerMac/KankonPresentationMaker-Mac-1.0.1-osx-x64.zip", "sha256": "7629A9BDE7398A4822B8A7D7BB65AFA440EC3D40C13B919D5B1D2CFBF33D253C" }
 }
