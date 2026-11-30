@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonDocTranslator-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "4B0CCAB8A82BB920FA5035396493485B8DC7389D09324505A13A4783BEA92493",
+  "macX64": "KankonDocTranslator-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "553D096A7856E88C2EF4BCCACCDA5018B25C0E88090EE82B7AABA5381865686C",
+  "arm64": { "url": "apps/KankonDocTranslatorMac/KankonDocTranslator-Mac-1.0.0-osx-arm64.zip", "sha256": "4B0CCAB8A82BB920FA5035396493485B8DC7389D09324505A13A4783BEA92493" },
+  "x64": { "url": "apps/KankonDocTranslatorMac/KankonDocTranslator-Mac-1.0.0-osx-x64.zip", "sha256": "553D096A7856E88C2EF4BCCACCDA5018B25C0E88090EE82B7AABA5381865686C" }
+}
