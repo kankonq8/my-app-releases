@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonContentWriter-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "B49F515F6C21C96CD4F5C0E80C555A45AF51F75D66D6825FF7D0EDC0A6B4FC77",
-  "macX64": "KankonContentWriter-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "6B511125A30AC930805A3E94EA4441677E4E6B7D2FEA4BBF3D50EDD5D7E56053",
-  "arm64": { "url": "apps/KankonContentWriterMac/KankonContentWriter-Mac-1.0.0-osx-arm64.zip", "sha256": "B49F515F6C21C96CD4F5C0E80C555A45AF51F75D66D6825FF7D0EDC0A6B4FC77" },
-  "x64": { "url": "apps/KankonContentWriterMac/KankonContentWriter-Mac-1.0.0-osx-x64.zip", "sha256": "6B511125A30AC930805A3E94EA4441677E4E6B7D2FEA4BBF3D50EDD5D7E56053" }
+  "version": "1.0.1",
+  "macArm64": "KankonContentWriter-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "A1333A7FEBCD644AE1A34A7DA73534C5807245376CF6FB51E1BBC653B91FA1E7",
+  "macX64": "KankonContentWriter-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "33B596EC4C53C72767B59E008F2CAE8CA97A8046B04F8B71AABD452FD4B5F32F",
+  "arm64": { "url": "apps/KankonContentWriterMac/KankonContentWriter-Mac-1.0.1-osx-arm64.zip", "sha256": "A1333A7FEBCD644AE1A34A7DA73534C5807245376CF6FB51E1BBC653B91FA1E7" },
+  "x64": { "url": "apps/KankonContentWriterMac/KankonContentWriter-Mac-1.0.1-osx-x64.zip", "sha256": "33B596EC4C53C72767B59E008F2CAE8CA97A8046B04F8B71AABD452FD4B5F32F" }
 }
