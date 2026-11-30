@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonLanguageTutor-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "54A2633AF43B8C23E85DE0E3355B6744B6589403ACC7C4CB9CB23EF8534762CA",
-  "macX64": "KankonLanguageTutor-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "184EC71D5CAB2FDA0CC0C7E2C19637462A4D0C5B10F6D82598BA6C132C1320B1",
-  "arm64": { "url": "apps/KankonLanguageTutorMac/KankonLanguageTutor-Mac-1.0.0-osx-arm64.zip", "sha256": "54A2633AF43B8C23E85DE0E3355B6744B6589403ACC7C4CB9CB23EF8534762CA" },
-  "x64": { "url": "apps/KankonLanguageTutorMac/KankonLanguageTutor-Mac-1.0.0-osx-x64.zip", "sha256": "184EC71D5CAB2FDA0CC0C7E2C19637462A4D0C5B10F6D82598BA6C132C1320B1" }
+  "version": "1.0.1",
+  "macArm64": "KankonLanguageTutor-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "C8FA52F399B9A31E0A51573F6080DA5BF463409EFF4DD23215BEF82743327CDA",
+  "macX64": "KankonLanguageTutor-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "91308271F4E39BA7D4EEDA245FA7199A8CCD7F392F44F5795D9C6144D2252617",
+  "arm64": { "url": "apps/KankonLanguageTutorMac/KankonLanguageTutor-Mac-1.0.1-osx-arm64.zip", "sha256": "C8FA52F399B9A31E0A51573F6080DA5BF463409EFF4DD23215BEF82743327CDA" },
+  "x64": { "url": "apps/KankonLanguageTutorMac/KankonLanguageTutor-Mac-1.0.1-osx-x64.zip", "sha256": "91308271F4E39BA7D4EEDA245FA7199A8CCD7F392F44F5795D9C6144D2252617" }
 }
