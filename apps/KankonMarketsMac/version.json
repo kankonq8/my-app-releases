@@ -1,13 +1,13 @@
 {
-  "version": "1.6.0",
-  "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.0-osx-universal.zip",
-  "sha256": "77E21C53F63AC2C5256E6F181F4039BF0D12FB39452D90A73B0FC07B758634EF",
+  "version": "1.6.3",
+  "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.3-osx-universal.zip",
+  "sha256": "5B1C1F089915520BCF8C14A1BFD0F0E799C03C563DB6A06BEDD23986945B1D75",
   "arm64": {
-    "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.0-osx-universal.zip",
-    "sha256": "77E21C53F63AC2C5256E6F181F4039BF0D12FB39452D90A73B0FC07B758634EF"
+    "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.3-osx-universal.zip",
+    "sha256": "5B1C1F089915520BCF8C14A1BFD0F0E799C03C563DB6A06BEDD23986945B1D75"
   },
   "x64": {
-    "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.0-osx-universal.zip",
-    "sha256": "77E21C53F63AC2C5256E6F181F4039BF0D12FB39452D90A73B0FC07B758634EF"
+    "url": "apps/KankonMarketsMac/KankonMarkets-Mac-1.6.3-osx-universal.zip",
+    "sha256": "5B1C1F089915520BCF8C14A1BFD0F0E799C03C563DB6A06BEDD23986945B1D75"
   }
 }
