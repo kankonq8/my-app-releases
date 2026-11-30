@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonCvAssistant-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "DD2986B7DFB83206D023F1F9DDE4D342CBE0F4E44964A5D1191EA3814834B979",
+  "macX64": "KankonCvAssistant-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "F5CE713D5BBC63DE614F20E84417AFD3DD91C18AB2972D020160E2471CDD51B2",
+  "arm64": { "url": "apps/KankonCvAssistantMac/KankonCvAssistant-Mac-1.0.0-osx-arm64.zip", "sha256": "DD2986B7DFB83206D023F1F9DDE4D342CBE0F4E44964A5D1191EA3814834B979" },
+  "x64": { "url": "apps/KankonCvAssistantMac/KankonCvAssistant-Mac-1.0.0-osx-x64.zip", "sha256": "F5CE713D5BBC63DE614F20E84417AFD3DD91C18AB2972D020160E2471CDD51B2" }
+}
