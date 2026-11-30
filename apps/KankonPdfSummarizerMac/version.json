@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonPdfSummarizer-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "C490F003027953FF7471F92C88B6E4B9D01704A1D52E5A3DD98B4438380B3A70",
+  "macX64": "KankonPdfSummarizer-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "39F4FFC78717B13C8A72163C371B29DD16E8E31E75EB886C0E9138C2C2C3499F",
+  "arm64": { "url": "apps/KankonPdfSummarizerMac/KankonPdfSummarizer-Mac-1.0.0-osx-arm64.zip", "sha256": "C490F003027953FF7471F92C88B6E4B9D01704A1D52E5A3DD98B4438380B3A70" },
+  "x64": { "url": "apps/KankonPdfSummarizerMac/KankonPdfSummarizer-Mac-1.0.0-osx-x64.zip", "sha256": "39F4FFC78717B13C8A72163C371B29DD16E8E31E75EB886C0E9138C2C2C3499F" }
+}
