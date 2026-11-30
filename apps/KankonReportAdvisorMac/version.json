@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonReportAdvisor-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "05D5EF400EF8576FC9113BCFA8A1490B8DCAE109693249A2FCFACD5FF4311F4A",
+  "macX64": "KankonReportAdvisor-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "8A2394F7A24E00D0265F8E3C90C8B657BEF6921B9914915CFC518BBF4A534857",
+  "arm64": { "url": "apps/KankonReportAdvisorMac/KankonReportAdvisor-Mac-1.0.0-osx-arm64.zip", "sha256": "05D5EF400EF8576FC9113BCFA8A1490B8DCAE109693249A2FCFACD5FF4311F4A" },
+  "x64": { "url": "apps/KankonReportAdvisorMac/KankonReportAdvisor-Mac-1.0.0-osx-x64.zip", "sha256": "8A2394F7A24E00D0265F8E3C90C8B657BEF6921B9914915CFC518BBF4A534857" }
+}
