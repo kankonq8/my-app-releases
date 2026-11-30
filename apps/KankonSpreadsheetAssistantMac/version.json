@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonSpreadsheetAssistant-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "ED15A9BAC4FC7806A35FB1590C962837E308E3BC5C04BBB3C40E298C88FBE745",
+  "macX64": "KankonSpreadsheetAssistant-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "5763387ABFDDB2462DA70C6C19A79ED7E8D4C9936387DC7DFAC74270A297A74E",
+  "arm64": { "url": "apps/KankonSpreadsheetAssistantMac/KankonSpreadsheetAssistant-Mac-1.0.0-osx-arm64.zip", "sha256": "ED15A9BAC4FC7806A35FB1590C962837E308E3BC5C04BBB3C40E298C88FBE745" },
+  "x64": { "url": "apps/KankonSpreadsheetAssistantMac/KankonSpreadsheetAssistant-Mac-1.0.0-osx-x64.zip", "sha256": "5763387ABFDDB2462DA70C6C19A79ED7E8D4C9936387DC7DFAC74270A297A74E" }
+}
