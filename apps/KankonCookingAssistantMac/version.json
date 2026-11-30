@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonCookingAssistant-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "658B1E9DEB8F2CEBC4FAA9F8F6D4AE767B3BD46CD5BB3C5A315B0EBA521BFADE",
-  "macX64": "KankonCookingAssistant-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "E83C42F17E8E66E6A5743CEE501BEDA94ACCDEEFF3E53E932C4A88E6BD1946CF",
-  "arm64": { "url": "apps/KankonCookingAssistantMac/KankonCookingAssistant-Mac-1.0.0-osx-arm64.zip", "sha256": "658B1E9DEB8F2CEBC4FAA9F8F6D4AE767B3BD46CD5BB3C5A315B0EBA521BFADE" },
-  "x64": { "url": "apps/KankonCookingAssistantMac/KankonCookingAssistant-Mac-1.0.0-osx-x64.zip", "sha256": "E83C42F17E8E66E6A5743CEE501BEDA94ACCDEEFF3E53E932C4A88E6BD1946CF" }
+  "version": "1.0.1",
+  "macArm64": "KankonCookingAssistant-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "4FF7EE24F20C03BF5E74B6C2CC024007536664551A58997F6A030398574FC844",
+  "macX64": "KankonCookingAssistant-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "2FCFE75B059C08F7179D46F3CF12E2B2789250537E358EA4A3F1957141EAD099",
+  "arm64": { "url": "apps/KankonCookingAssistantMac/KankonCookingAssistant-Mac-1.0.1-osx-arm64.zip", "sha256": "4FF7EE24F20C03BF5E74B6C2CC024007536664551A58997F6A030398574FC844" },
+  "x64": { "url": "apps/KankonCookingAssistantMac/KankonCookingAssistant-Mac-1.0.1-osx-x64.zip", "sha256": "2FCFE75B059C08F7179D46F3CF12E2B2789250537E358EA4A3F1957141EAD099" }
 }
