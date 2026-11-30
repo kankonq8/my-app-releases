@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonVoiceTranscriber-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "B766FBFFEAEE6C172CE53003A86B1FA36071B6B36C3612A0F8209F701CB59753",
-  "macX64": "KankonVoiceTranscriber-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "98E59707F46EAD1FC6BCB2C0C74DAC147A1D89FC800BD161B15CA7C517971662",
-  "arm64": { "url": "apps/KankonVoiceTranscriberMac/KankonVoiceTranscriber-Mac-1.0.0-osx-arm64.zip", "sha256": "B766FBFFEAEE6C172CE53003A86B1FA36071B6B36C3612A0F8209F701CB59753" },
-  "x64": { "url": "apps/KankonVoiceTranscriberMac/KankonVoiceTranscriber-Mac-1.0.0-osx-x64.zip", "sha256": "98E59707F46EAD1FC6BCB2C0C74DAC147A1D89FC800BD161B15CA7C517971662" }
+  "version": "1.0.1",
+  "macArm64": "KankonVoiceTranscriber-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "55F6AB3F7D2D7468D7EEE32B0985B99D160B1FEBD608F3043DA45367F8D55160",
+  "macX64": "KankonVoiceTranscriber-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "342A30C2C5226B46A2A5F880A8098342F50A9DEFEB52FA633F04CDBE13A54908",
+  "arm64": { "url": "apps/KankonVoiceTranscriberMac/KankonVoiceTranscriber-Mac-1.0.1-osx-arm64.zip", "sha256": "55F6AB3F7D2D7468D7EEE32B0985B99D160B1FEBD608F3043DA45367F8D55160" },
+  "x64": { "url": "apps/KankonVoiceTranscriberMac/KankonVoiceTranscriber-Mac-1.0.1-osx-x64.zip", "sha256": "342A30C2C5226B46A2A5F880A8098342F50A9DEFEB52FA633F04CDBE13A54908" }
 }
