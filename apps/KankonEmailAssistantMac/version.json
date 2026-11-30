@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "macArm64": "KankonEmailAssistant-Mac-1.0.0-osx-arm64.zip",
-  "macArm64Sha256": "1D7A8F156B6B3B0B13F3D605D382C179E1F1D15F232B121E55F08CB5297D4C6C",
-  "macX64": "KankonEmailAssistant-Mac-1.0.0-osx-x64.zip",
-  "macX64Sha256": "0291302BDF7CBCF60BB51E9FF866DF9B65E081B12551B28F38354E30E696C834",
-  "arm64": { "url": "apps/KankonEmailAssistantMac/KankonEmailAssistant-Mac-1.0.0-osx-arm64.zip", "sha256": "1D7A8F156B6B3B0B13F3D605D382C179E1F1D15F232B121E55F08CB5297D4C6C" },
-  "x64": { "url": "apps/KankonEmailAssistantMac/KankonEmailAssistant-Mac-1.0.0-osx-x64.zip", "sha256": "0291302BDF7CBCF60BB51E9FF866DF9B65E081B12551B28F38354E30E696C834" }
+  "version": "1.0.1",
+  "macArm64": "KankonEmailAssistant-Mac-1.0.1-osx-arm64.zip",
+  "macArm64Sha256": "8B5E0B007090A3D17EE325648A6DAB542AE1C7FAF269E2CFA4157A015EA8518A",
+  "macX64": "KankonEmailAssistant-Mac-1.0.1-osx-x64.zip",
+  "macX64Sha256": "F712D3D8DB50FE3446AC8A5D54947181A31E3EDB1B10E2F9209143B7271CA7F0",
+  "arm64": { "url": "apps/KankonEmailAssistantMac/KankonEmailAssistant-Mac-1.0.1-osx-arm64.zip", "sha256": "8B5E0B007090A3D17EE325648A6DAB542AE1C7FAF269E2CFA4157A015EA8518A" },
+  "x64": { "url": "apps/KankonEmailAssistantMac/KankonEmailAssistant-Mac-1.0.1-osx-x64.zip", "sha256": "F712D3D8DB50FE3446AC8A5D54947181A31E3EDB1B10E2F9209143B7271CA7F0" }
 }
