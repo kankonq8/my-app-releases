@@ -1,9 +1,9 @@
 {
-  "version": "1.1.1",
-  "macArm64": "KankonNetConfigReviewer-Mac-1.1.1-osx-arm64.zip",
-  "macArm64Sha256": "7127FD913F9C2380A0F89B269E995A083FCA26A5144688DA735A6FA8BB5E4529",
-  "macX64": "KankonNetConfigReviewer-Mac-1.1.1-osx-x64.zip",
-  "macX64Sha256": "53F3E255E716DB9CC734338424A74329695E24F3FFFE682245663C793C1B8E1A",
-  "arm64": { "url": "apps/KankonNetConfigReviewerMac/KankonNetConfigReviewer-Mac-1.1.1-osx-arm64.zip", "sha256": "7127FD913F9C2380A0F89B269E995A083FCA26A5144688DA735A6FA8BB5E4529" },
-  "x64": { "url": "apps/KankonNetConfigReviewerMac/KankonNetConfigReviewer-Mac-1.1.1-osx-x64.zip", "sha256": "53F3E255E716DB9CC734338424A74329695E24F3FFFE682245663C793C1B8E1A" }
+  "version": "1.2.0",
+  "macArm64": "KankonNetConfigReviewer-Mac-1.2.0-osx-arm64.zip",
+  "macArm64Sha256": "00007658BA415320C3877D90066F2030EB14AE2C6D79895F9CD78A872F499AFA",
+  "macX64": "KankonNetConfigReviewer-Mac-1.2.0-osx-x64.zip",
+  "macX64Sha256": "C9737AA15440B35379C57199EB47E25817029AEDFED7814542368103F7A00B35",
+  "arm64": { "url": "apps/KankonNetConfigReviewerMac/KankonNetConfigReviewer-Mac-1.2.0-osx-arm64.zip", "sha256": "00007658BA415320C3877D90066F2030EB14AE2C6D79895F9CD78A872F499AFA" },
+  "x64": { "url": "apps/KankonNetConfigReviewerMac/KankonNetConfigReviewer-Mac-1.2.0-osx-x64.zip", "sha256": "C9737AA15440B35379C57199EB47E25817029AEDFED7814542368103F7A00B35" }
 }
