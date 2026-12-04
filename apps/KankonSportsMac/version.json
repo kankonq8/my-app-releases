@@ -1,0 +1,15 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonSports-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "C64A531B39E8C409A31E7F66086F523A4927FC9AE6C2FB57FA76912551ECADF3",
+  "macX64": "KankonSports-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "78795CC7686BCA4BBBD1505FBAFF8543B9A680D3A42B480117A9163D65079106",
+  "arm64": {
+    "url": "apps/KankonSportsMac/KankonSports-Mac-1.0.0-osx-arm64.zip",
+    "sha256": "C64A531B39E8C409A31E7F66086F523A4927FC9AE6C2FB57FA76912551ECADF3"
+  },
+  "x64": {
+    "url": "apps/KankonSportsMac/KankonSports-Mac-1.0.0-osx-x64.zip",
+    "sha256": "78795CC7686BCA4BBBD1505FBAFF8543B9A680D3A42B480117A9163D65079106"
+  }
+}
