@@ -1,15 +1,15 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonElectrical-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "CB39834A0273AA2ABC44B09F8006B99062FD5F374892C06853CDD30C510CCB94",
-  "macX64": "KankonElectrical-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "717B04711AB8D17E42E024673EC687358C264B9A9B63F8A5064B4401B9E80BFB",
+  "version": "1.1.0",
+  "macArm64": "KankonElectrical-Mac-1.1.0-osx-arm64.zip",
+  "macArm64Sha256": "E2A8E7578472E82BEE53E5A89C1C6FA2A4BB8043394DD54BF1E55D3BBB22F0E2",
+  "macX64": "KankonElectrical-Mac-1.1.0-osx-x64.zip",
+  "macX64Sha256": "DB48FA116F22814231F98C376EBFBC2F0E03C58D0178D5FDE703FA85A3FE6DE0",
   "arm64": {
-    "url": "apps/KankonElectricalMac/KankonElectrical-Mac-1.0.1-osx-arm64.zip",
-    "sha256": "CB39834A0273AA2ABC44B09F8006B99062FD5F374892C06853CDD30C510CCB94"
+    "url": "apps/KankonElectricalMac/KankonElectrical-Mac-1.1.0-osx-arm64.zip",
+    "sha256": "E2A8E7578472E82BEE53E5A89C1C6FA2A4BB8043394DD54BF1E55D3BBB22F0E2"
   },
   "x64": {
-    "url": "apps/KankonElectricalMac/KankonElectrical-Mac-1.0.1-osx-x64.zip",
-    "sha256": "717B04711AB8D17E42E024673EC687358C264B9A9B63F8A5064B4401B9E80BFB"
+    "url": "apps/KankonElectricalMac/KankonElectrical-Mac-1.1.0-osx-x64.zip",
+    "sha256": "DB48FA116F22814231F98C376EBFBC2F0E03C58D0178D5FDE703FA85A3FE6DE0"
   }
 }
