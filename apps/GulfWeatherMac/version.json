@@ -1,7 +1,7 @@
 {
-  "version": "2.0.1",
-  "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.1-osx-universal.zip",
-  "sha256": "D353F2EC7FF7155577E469D972BD8D968B8C4984EFA918107718E4CDBFBC0740",
-  "arm64": { "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.1-osx-universal.zip", "sha256": "D353F2EC7FF7155577E469D972BD8D968B8C4984EFA918107718E4CDBFBC0740" },
-  "x64": { "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.1-osx-universal.zip", "sha256": "D353F2EC7FF7155577E469D972BD8D968B8C4984EFA918107718E4CDBFBC0740" }
+  "version": "2.0.2",
+  "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.2-osx-universal.zip",
+  "sha256": "BADEE839CAFB8BB455550FFA9FF99428EE0A3B06B4BB8CC1724DC76E5EA58446",
+  "arm64": { "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.2-osx-universal.zip", "sha256": "BADEE839CAFB8BB455550FFA9FF99428EE0A3B06B4BB8CC1724DC76E5EA58446" },
+  "x64": { "url": "apps/GulfWeatherMac/GulfWeather-Mac-2.0.2-osx-universal.zip", "sha256": "BADEE839CAFB8BB455550FFA9FF99428EE0A3B06B4BB8CC1724DC76E5EA58446" }
 }
