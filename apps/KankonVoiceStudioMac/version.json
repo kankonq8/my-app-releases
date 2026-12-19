@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonVoiceStudio-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "7DEA4243A44034B61D271C3BA2DE35DCCDCA0AE24F995C70A0B081BDA470F7A4",
+  "macX64": "KankonVoiceStudio-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "1E76FEDFD383CA3961099D13E72CF27D46DB975746794F0A6FB62FFB39B93957",
+  "arm64": { "url": "apps/KankonVoiceStudioMac/KankonVoiceStudio-Mac-1.0.0-osx-arm64.zip", "sha256": "7DEA4243A44034B61D271C3BA2DE35DCCDCA0AE24F995C70A0B081BDA470F7A4" },
+  "x64": { "url": "apps/KankonVoiceStudioMac/KankonVoiceStudio-Mac-1.0.0-osx-x64.zip", "sha256": "1E76FEDFD383CA3961099D13E72CF27D46DB975746794F0A6FB62FFB39B93957" }
+}
