@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonScreenshotMover-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "83DFA55E3429E6647F757D3F2C43E0992CD6CD750DDAF34FAFEECCA855B15464",
-  "macX64": "KankonScreenshotMover-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "12C9978884D4F828BEC9081F91309ACA597216185822ACEDF52D551831115428",
-  "arm64": { "url": "apps/KankonScreenshotMoverMac/KankonScreenshotMover-Mac-1.0.1-osx-arm64.zip", "sha256": "83DFA55E3429E6647F757D3F2C43E0992CD6CD750DDAF34FAFEECCA855B15464" },
-  "x64": { "url": "apps/KankonScreenshotMoverMac/KankonScreenshotMover-Mac-1.0.1-osx-x64.zip", "sha256": "12C9978884D4F828BEC9081F91309ACA597216185822ACEDF52D551831115428" }
+  "version": "1.1.0",
+  "macArm64": "KankonScreenshotMover-Mac-1.1.0-osx-arm64.zip",
+  "macArm64Sha256": "9E3E7EDE802AD5E996FFA058A9665EF80A0594CBE06EC67D8516E7AE893CC020",
+  "macX64": "KankonScreenshotMover-Mac-1.1.0-osx-x64.zip",
+  "macX64Sha256": "4EC32DFCE62FA2A2BD22AEC75111FE2F64ADA9F28A5F283C3F038B1859501B13",
+  "arm64": { "url": "apps/KankonScreenshotMoverMac/KankonScreenshotMover-Mac-1.1.0-osx-arm64.zip", "sha256": "9E3E7EDE802AD5E996FFA058A9665EF80A0594CBE06EC67D8516E7AE893CC020" },
+  "x64": { "url": "apps/KankonScreenshotMoverMac/KankonScreenshotMover-Mac-1.1.0-osx-x64.zip", "sha256": "4EC32DFCE62FA2A2BD22AEC75111FE2F64ADA9F28A5F283C3F038B1859501B13" }
 }
