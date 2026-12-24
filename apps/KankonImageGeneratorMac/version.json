@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonImageGenerator-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "A9772F61D0C26D16EE12DAD8FBBA9C0E5FAFDFBD15670955FA00D8E7C4FDB836",
-  "macX64": "KankonImageGenerator-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "4498869B0187C6DE3EAE0AFFDE70B6662179C8EF71F7A5A68A1B895FB8915524",
-  "arm64": { "url": "apps/KankonImageGeneratorMac/KankonImageGenerator-Mac-1.0.1-osx-arm64.zip", "sha256": "A9772F61D0C26D16EE12DAD8FBBA9C0E5FAFDFBD15670955FA00D8E7C4FDB836" },
-  "x64": { "url": "apps/KankonImageGeneratorMac/KankonImageGenerator-Mac-1.0.1-osx-x64.zip", "sha256": "4498869B0187C6DE3EAE0AFFDE70B6662179C8EF71F7A5A68A1B895FB8915524" }
+  "version": "1.0.2",
+  "macArm64": "KankonImageGenerator-Mac-1.0.2-osx-arm64.zip",
+  "macArm64Sha256": "C53139FFEDCE41D80ED617E9D3F8972E880D6A914B87C371079526CE301AE96F",
+  "macX64": "KankonImageGenerator-Mac-1.0.2-osx-x64.zip",
+  "macX64Sha256": "E3EC2CBD6CD179C452FFD559CAABB75324196D6812C3382865D5D0515181C63A",
+  "arm64": { "url": "apps/KankonImageGeneratorMac/KankonImageGenerator-Mac-1.0.2-osx-arm64.zip", "sha256": "C53139FFEDCE41D80ED617E9D3F8972E880D6A914B87C371079526CE301AE96F" },
+  "x64": { "url": "apps/KankonImageGeneratorMac/KankonImageGenerator-Mac-1.0.2-osx-x64.zip", "sha256": "E3EC2CBD6CD179C452FFD559CAABB75324196D6812C3382865D5D0515181C63A" }
 }
