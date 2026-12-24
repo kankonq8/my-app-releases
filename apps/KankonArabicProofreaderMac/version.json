@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonArabicProofreader-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "F7B29CD43E71397CAD266AB969F433948A4DF28C134F51746C7AD267F9D6106C",
-  "macX64": "KankonArabicProofreader-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "1F78C22DA6CB7F57E311D45047DFF9654CDF6CB82F16181E05903DA71E405374",
-  "arm64": { "url": "apps/KankonArabicProofreaderMac/KankonArabicProofreader-Mac-1.0.1-osx-arm64.zip", "sha256": "F7B29CD43E71397CAD266AB969F433948A4DF28C134F51746C7AD267F9D6106C" },
-  "x64": { "url": "apps/KankonArabicProofreaderMac/KankonArabicProofreader-Mac-1.0.1-osx-x64.zip", "sha256": "1F78C22DA6CB7F57E311D45047DFF9654CDF6CB82F16181E05903DA71E405374" }
+  "version": "1.0.2",
+  "macArm64": "KankonArabicProofreader-Mac-1.0.2-osx-arm64.zip",
+  "macArm64Sha256": "648E36B294D6884CA3318080B8F35D6BF732523DA4EAAAAAAB48502AC9EAEBEC",
+  "macX64": "KankonArabicProofreader-Mac-1.0.2-osx-x64.zip",
+  "macX64Sha256": "9122D020963EBF3A9192E99B5343C5088440EDA73C3D3DAE87046911AC477B4D",
+  "arm64": { "url": "apps/KankonArabicProofreaderMac/KankonArabicProofreader-Mac-1.0.2-osx-arm64.zip", "sha256": "648E36B294D6884CA3318080B8F35D6BF732523DA4EAAAAAAB48502AC9EAEBEC" },
+  "x64": { "url": "apps/KankonArabicProofreaderMac/KankonArabicProofreader-Mac-1.0.2-osx-x64.zip", "sha256": "9122D020963EBF3A9192E99B5343C5088440EDA73C3D3DAE87046911AC477B4D" }
 }
