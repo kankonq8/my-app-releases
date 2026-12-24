@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonItScriptHelper-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "C8FB4A15DF1DFED232D83C22B51A2E3C0A53CFF5EDFC95E4D79870238F00DF65",
-  "macX64": "KankonItScriptHelper-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "45834FC11EE1A36A0F89CEB6623A1F35EA25F05AE96A8876AE673FD97C299F5E",
-  "arm64": { "url": "apps/KankonItScriptHelperMac/KankonItScriptHelper-Mac-1.0.1-osx-arm64.zip", "sha256": "C8FB4A15DF1DFED232D83C22B51A2E3C0A53CFF5EDFC95E4D79870238F00DF65" },
-  "x64": { "url": "apps/KankonItScriptHelperMac/KankonItScriptHelper-Mac-1.0.1-osx-x64.zip", "sha256": "45834FC11EE1A36A0F89CEB6623A1F35EA25F05AE96A8876AE673FD97C299F5E" }
+  "version": "1.0.2",
+  "macArm64": "KankonItScriptHelper-Mac-1.0.2-osx-arm64.zip",
+  "macArm64Sha256": "6C6E5156ED3D02E36A52DD10F0456EC2D21DAF1787B00FDE189BC0C01F6A7CCD",
+  "macX64": "KankonItScriptHelper-Mac-1.0.2-osx-x64.zip",
+  "macX64Sha256": "4C51B75A9411BB28DBB72FE105D8D135927F1857F2AEEA599C4134B17F474D82",
+  "arm64": { "url": "apps/KankonItScriptHelperMac/KankonItScriptHelper-Mac-1.0.2-osx-arm64.zip", "sha256": "6C6E5156ED3D02E36A52DD10F0456EC2D21DAF1787B00FDE189BC0C01F6A7CCD" },
+  "x64": { "url": "apps/KankonItScriptHelperMac/KankonItScriptHelper-Mac-1.0.2-osx-x64.zip", "sha256": "4C51B75A9411BB28DBB72FE105D8D135927F1857F2AEEA599C4134B17F474D82" }
 }
