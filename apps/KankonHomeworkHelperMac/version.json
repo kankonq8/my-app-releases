@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonHomeworkHelper-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "8A6957F5174B6A803BC90BF503DFA57B2CD8B573DB9DA472FDE2B93B8DBB773F",
-  "macX64": "KankonHomeworkHelper-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "AA8A54BDCC01602A37902855DB21162A606DCB9BEDD9033325AC9E09382347D1",
-  "arm64": { "url": "apps/KankonHomeworkHelperMac/KankonHomeworkHelper-Mac-1.0.1-osx-arm64.zip", "sha256": "8A6957F5174B6A803BC90BF503DFA57B2CD8B573DB9DA472FDE2B93B8DBB773F" },
-  "x64": { "url": "apps/KankonHomeworkHelperMac/KankonHomeworkHelper-Mac-1.0.1-osx-x64.zip", "sha256": "AA8A54BDCC01602A37902855DB21162A606DCB9BEDD9033325AC9E09382347D1" }
+  "version": "1.0.2",
+  "macArm64": "KankonHomeworkHelper-Mac-1.0.2-osx-arm64.zip",
+  "macArm64Sha256": "FB72030FE4DA2A658E23A0BA9D5DEEA4B0E147E41BF8A6E1ED89320671C4EB39",
+  "macX64": "KankonHomeworkHelper-Mac-1.0.2-osx-x64.zip",
+  "macX64Sha256": "74225F8C5BC8035159056289C054A34B5850A8825D38DE195B0389452EE50AD6",
+  "arm64": { "url": "apps/KankonHomeworkHelperMac/KankonHomeworkHelper-Mac-1.0.2-osx-arm64.zip", "sha256": "FB72030FE4DA2A658E23A0BA9D5DEEA4B0E147E41BF8A6E1ED89320671C4EB39" },
+  "x64": { "url": "apps/KankonHomeworkHelperMac/KankonHomeworkHelper-Mac-1.0.2-osx-x64.zip", "sha256": "74225F8C5BC8035159056289C054A34B5850A8825D38DE195B0389452EE50AD6" }
 }
