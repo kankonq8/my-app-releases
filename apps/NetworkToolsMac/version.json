@@ -1,11 +1,9 @@
 {
-  "version": "1.2.8",
-  "arm64": {
-    "url": "apps/NetworkToolsMac/NetworkTools-Mac-1.2.8-osx-arm64.zip",
-    "sha256": "9FF46FCD6EC0371551D69A7E5689C4F82CD132B2CE1748CE94385B2BC83278A3"
-  },
-  "x64": {
-    "url": "apps/NetworkToolsMac/NetworkTools-Mac-1.2.8-osx-x64.zip",
-    "sha256": "1BA6CCB6561B4C2A14E433BE905074025116A085BB1CCE5A6AB1A9122347DB2B"
-  }
+  "version": "1.2.9",
+  "macArm64": "NetworkTools-Mac-1.2.9-osx-arm64.zip",
+  "macArm64Sha256": "1D9759DC5287ECCA4F73492DAE7FF444C63B435755206069F95A12B7C7DDFD61",
+  "macX64": "NetworkTools-Mac-1.2.9-osx-x64.zip",
+  "macX64Sha256": "A3220276F3839AE1189646A130DEE3B3B96D3A2813820AD5AB5BBE7014B14526",
+  "arm64": { "url": "apps/NetworkToolsMac/NetworkTools-Mac-1.2.9-osx-arm64.zip", "sha256": "1D9759DC5287ECCA4F73492DAE7FF444C63B435755206069F95A12B7C7DDFD61" },
+  "x64": { "url": "apps/NetworkToolsMac/NetworkTools-Mac-1.2.9-osx-x64.zip", "sha256": "A3220276F3839AE1189646A130DEE3B3B96D3A2813820AD5AB5BBE7014B14526" }
 }
