@@ -1,0 +1,19 @@
+{
+  "en": "Rayan Puzzle (بزل ريان) is a jumping and puzzle game for all ages, made for children, with a girl named Rayan.\n\nComing soon: iPhone · iPad · Android\nThe game is still being prepared. Its page, playrayanpuzzle.com, is open now.\n\nWhat is in the game\n• Jump through 40 levels and solve puzzles.\n• Matchstick puzzles: move one stick to fix a sum (100 in the game, 4 to try on the page).\n• Build a house from wood and stone, and grow pumpkins, watermelons and flowers.\n• Car races in 3 cities.\n• Open boxes to collect gold, keys and clothes.\n• Dress Rayan your way: hijab, clothes, trousers or dress, and colours.\n• Take pictures in the game and keep them in the album.\n• A short film starring Rayan.\n• Play with friends: friend codes, ready-made names, best times and ghost races. Online play stays off until a grown-up turns it on.\n• No ads and no real-money purchases: Rupees are earned by playing only.\n\nHow to use\n1. Press Open (or Open the game page). The game's page opens in your web browser; nothing is downloaded or installed.\n2. On the page, watch Rayan's film, try a matchstick puzzle and dress Rayan up.\n3. The page opens in Arabic; press English at the top to switch.\n4. Come back to the page when the game is released for iPhone, iPad and Android.",
+  "ar": "بزل ريان (Rayan Puzzle) لعبة قفز وألغاز مناسبة لجميع الأعمار وموجَّهة إلى الأطفال، بطلتها فتاة اسمها ريان.\n\nقريبًا: آيفون · آيباد · أندرويد\nما زال العمل جاريًا على تجهيز اللعبة، أما صفحتها playrayanpuzzle.com فمتاحة الآن.\n\nمحتويات اللعبة\n• القفز عبر 40 مرحلة وحلّ الألغاز.\n• ألغاز أعواد الثقاب: حرّك عودًا واحدًا لتصحيح العملية الحسابية (100 لغز في اللعبة، ويمكن تجربة 4 منها في الصفحة).\n• بناء بيت من الخشب والحجر، وزراعة القرع والبطيخ والورد.\n• سباقات سيارات في 3 مدن.\n• فتح الصناديق لجمع الذهب والمفاتيح والملابس.\n• تصميم مظهر ريان: الحجاب والملابس، والبنطلون أو الفستان، والألوان.\n• التقاط الصور داخل اللعبة وحفظها في الألبوم.\n• فيلم قصير بطلته ريان.\n• اللعب مع الأصدقاء: رموز الأصدقاء، وأسماء جاهزة، وأفضل الأوقات، وسباق الأطياف. ويبقى اللعب عبر الإنترنت متوقفًا حتى يشغّله شخص بالغ.\n• بلا إعلانات ولا مشتريات بأموال حقيقية؛ فالروبيات تُكسب باللعب فقط.\n\nطريقة الاستخدام\n1. انقر «فتح» (أو «افتح صفحة اللعبة»)؛ فتُفتح صفحة اللعبة في المتصفح، ولا يُنزَّل ولا يُثبَّت أي شيء.\n2. في الصفحة، شاهد فيلم ريان، وجرّب لغز أعواد الثقاب، وصمّم مظهر ريان.\n3. تفتح الصفحة بالعربية، وللتحويل إلى الإنجليزية انقر English في أعلاها.\n4. عُد إلى الصفحة عند صدور اللعبة على آيفون وآيباد وأندرويد.",
+  "note": "Coming soon: iPhone · iPad · Android",
+  "noteAr": "قريبًا: آيفون · آيباد · أندرويد",
+  "iconUrl": "https://raw.githubusercontent.com/kankonq8/my-app-releases/main/apps/RayanPuzzle/icon.png",
+  "links": [
+    {
+      "url": "https://playrayanpuzzle.com/",
+      "en": "Open the game page",
+      "ar": "افتح صفحة اللعبة"
+    },
+    {
+      "url": "https://playrayanpuzzle.com/#privacy",
+      "en": "Privacy policy",
+      "ar": "سياسة الخصوصية"
+    }
+  ]
+}
