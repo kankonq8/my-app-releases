@@ -1,0 +1,9 @@
+{
+  "version": "1.0.3",
+  "macArm64": "KankonNews-Mac-1.0.3-osx-universal.zip",
+  "macArm64Sha256": "F20B56F804B1077436F67455A062F8A9FC8E705284D7E517492AACBF80B3837D",
+  "macX64": "KankonNews-Mac-1.0.3-osx-universal.zip",
+  "macX64Sha256": "F20B56F804B1077436F67455A062F8A9FC8E705284D7E517492AACBF80B3837D",
+  "arm64": { "url": "apps/KankonNewsMac/KankonNews-Mac-1.0.3-osx-universal.zip", "sha256": "F20B56F804B1077436F67455A062F8A9FC8E705284D7E517492AACBF80B3837D" },
+  "x64": { "url": "apps/KankonNewsMac/KankonNews-Mac-1.0.3-osx-universal.zip", "sha256": "F20B56F804B1077436F67455A062F8A9FC8E705284D7E517492AACBF80B3837D" }
+}
