@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "macArm64": "KankonContractsHelper-Mac-1.0.1-osx-arm64.zip",
-  "macArm64Sha256": "1E7347D016702D49DDDE07744B58C87C379E18DA9A6009C009F7C7680677769D",
-  "macX64": "KankonContractsHelper-Mac-1.0.1-osx-x64.zip",
-  "macX64Sha256": "6EE44DE0FBA41EB0489BD4A5519F46C6703765DDFAFEDC5F47405DB8BC8AD725",
-  "arm64": { "url": "apps/KankonContractsHelperMac/KankonContractsHelper-Mac-1.0.1-osx-arm64.zip", "sha256": "1E7347D016702D49DDDE07744B58C87C379E18DA9A6009C009F7C7680677769D" },
-  "x64": { "url": "apps/KankonContractsHelperMac/KankonContractsHelper-Mac-1.0.1-osx-x64.zip", "sha256": "6EE44DE0FBA41EB0489BD4A5519F46C6703765DDFAFEDC5F47405DB8BC8AD725" }
+  "version": "1.0.2",
+  "macArm64": "KankonContractsHelper-Mac-1.0.2-osx-arm64.zip",
+  "macArm64Sha256": "2A5AFDD7B211EF8BB73582D3E4CD23CC99379242EA727ED26168876C2EF6CD67",
+  "macX64": "KankonContractsHelper-Mac-1.0.2-osx-x64.zip",
+  "macX64Sha256": "944B31A8FF25B4F41E4692AE59FD426CA725556E981CBED735FAF1C567037DCA",
+  "arm64": { "url": "apps/KankonContractsHelperMac/KankonContractsHelper-Mac-1.0.2-osx-arm64.zip", "sha256": "2A5AFDD7B211EF8BB73582D3E4CD23CC99379242EA727ED26168876C2EF6CD67" },
+  "x64": { "url": "apps/KankonContractsHelperMac/KankonContractsHelper-Mac-1.0.2-osx-x64.zip", "sha256": "944B31A8FF25B4F41E4692AE59FD426CA725556E981CBED735FAF1C567037DCA" }
 }
