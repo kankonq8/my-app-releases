@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonAudioEditor-Mac-1.0.0-osx-arm64.zip",
+  "macArm64Sha256": "FD6B57A697B7AA54C295A1159D16B0F165D1052C33D0ED229C30F898B444B756",
+  "macX64": "KankonAudioEditor-Mac-1.0.0-osx-x64.zip",
+  "macX64Sha256": "7113A022CD05945AE7F7A8A30B7A9552E1DE14D820135560CA99019258E125B6",
+  "arm64": { "url": "apps/KankonAudioEditorMac/KankonAudioEditor-Mac-1.0.0-osx-arm64.zip", "sha256": "FD6B57A697B7AA54C295A1159D16B0F165D1052C33D0ED229C30F898B444B756" },
+  "x64": { "url": "apps/KankonAudioEditorMac/KankonAudioEditor-Mac-1.0.0-osx-x64.zip", "sha256": "7113A022CD05945AE7F7A8A30B7A9552E1DE14D820135560CA99019258E125B6" }
+}
