@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "macArm64": "KankonWings-Mac-1.0.0-osx-universal.zip",
+  "macArm64Sha256": "77B2A875E4303E00E9251E41C9D9FCE2E6BE45FA4347CD60277EDDDE34E048E5",
+  "macX64": "KankonWings-Mac-1.0.0-osx-universal.zip",
+  "macX64Sha256": "77B2A875E4303E00E9251E41C9D9FCE2E6BE45FA4347CD60277EDDDE34E048E5",
+  "arm64": { "url": "apps/KankonWingsMac/KankonWings-Mac-1.0.0-osx-universal.zip", "sha256": "77B2A875E4303E00E9251E41C9D9FCE2E6BE45FA4347CD60277EDDDE34E048E5" },
+  "x64": { "url": "apps/KankonWingsMac/KankonWings-Mac-1.0.0-osx-universal.zip", "sha256": "77B2A875E4303E00E9251E41C9D9FCE2E6BE45FA4347CD60277EDDDE34E048E5" }
+}
