@@ -1,7 +1,7 @@
 {
-  "version": "1.6.15",
-  "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.6.15-osx-universal.zip",
-  "sha256": "A724BF7174A62D97AAD47F229BDDB25482C8788B8B7D76DFFB5A746335111E1F",
-  "arm64": { "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.6.15-osx-universal.zip", "sha256": "A724BF7174A62D97AAD47F229BDDB25482C8788B8B7D76DFFB5A746335111E1F" },
-  "x64": { "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.6.15-osx-universal.zip", "sha256": "A724BF7174A62D97AAD47F229BDDB25482C8788B8B7D76DFFB5A746335111E1F" }
+  "version": "1.7.0",
+  "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.7.0-osx-universal.zip",
+  "sha256": "DD6CC765F725791FE98F0EBB152ACD7AB5D162322EB7E33E60E06B90EAF7D787",
+  "arm64": { "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.7.0-osx-universal.zip", "sha256": "DD6CC765F725791FE98F0EBB152ACD7AB5D162322EB7E33E60E06B90EAF7D787" },
+  "x64": { "url": "apps/NetworkMonitorMac/NetworkMonitor-Mac-1.7.0-osx-universal.zip", "sha256": "DD6CC765F725791FE98F0EBB152ACD7AB5D162322EB7E33E60E06B90EAF7D787" }
 }
